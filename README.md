@@ -20,7 +20,7 @@ Selected works:
 ----
 
 - [x] Create a location-based rental and booking platform.  
-  Created [rab](https://github.com/lhypds/rab) (rental and booking) and published to (rab.gcc3.com)[https://rab.gcc3.com].  
+  Created [rab](https://github.com/lhypds/rab) (rental and booking) and published to [rab.gcc3.com](https://rab.gcc3.com).  
 
 - [x] Create a reverse tunneling tool that exposes local web services to the public internet.  
   Created [tnel]([http](https://github.com/lhypds/tnel).  
