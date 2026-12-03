@@ -19,6 +19,9 @@ Selected works:
 2026
 ----
 
+- [x] Create a web controller for touch pad devices.  
+  Created [webctr](https://github.com/lhypds/webctr) supports pob, pico-hid, Home Assistant.  
+
 - [x] Create a location-based rental and booking platform.  
   Created [rab](https://github.com/lhypds/rab) (rental and booking) and published to [rab.gcc3.com](https://rab.gcc3.com).  
 
